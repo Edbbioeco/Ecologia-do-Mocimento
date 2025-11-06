@@ -107,12 +107,6 @@ mapa_principal <- ggplot(data = br) +
                               text_col = "black",
                               unit_category = "metric",
                               bar_cols = c("black", "gold")) +
-  ggspatial::annotation_north_arrow(location = "tl",
-                                    height = unit(4, "cm"),
-                                    width = unit(4, "cm"),
-                                    style = ggspatial::north_arrow_nautical(fill = c("black", "gold"),
-                                                                            text_face = "bold",
-                                                                            text_size = 20)) +
   ggview::canvas(height = 10, width = 12)
 
 mapa_principal

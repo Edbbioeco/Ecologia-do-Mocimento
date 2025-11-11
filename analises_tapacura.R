@@ -314,7 +314,6 @@ unido_bb <- dplyr::bind_rows(bb_contour_95 |>
 
 unido_bb
 
-
 ## Visualizando ----
 
 ggplot() +
